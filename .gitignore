@@ -1,0 +1,11 @@
+# Dependencias y builds
+node_modules/
+
+# Secretos: nunca subir claves reales
+.env
+.env.*
+!.env.example
+
+# Archivos de Vercel y del sistema
+.vercel/
+.DS_Store

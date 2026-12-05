@@ -1,0 +1,13 @@
+{
+  "name": "noticias-newsapi",
+  "version": "1.0.0",
+  "description": "Página de noticias con News API, desplegable en Vercel.",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env dev-server.js",
+    "test": "node --test test/news.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

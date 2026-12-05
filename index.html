@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Noticias del día</title>
+    <meta name="description" content="Página de noticias usando News API." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>📰 Noticias del día</h1>
+      <p class="subtitle">Titulares y búsqueda con News API</p>
+    </header>
+
+    <main>
+      <form id="search-form" class="controls" autocomplete="off">
+        <label>
+          País
+          <select id="country">
+            <option value="mx">México</option>
+            <option value="ar">Argentina</option>
+            <option value="co">Colombia</option>
+            <option value="us">Estados Unidos</option>
+          </select>
+        </label>
+
+        <label>
+          Categoría
+          <select id="category">
+            <option value="general">General</option>
+            <option value="business">Negocios</option>
+            <option value="technology">Tecnología</option>
+            <option value="science">Ciencia</option>
+            <option value="health">Salud</option>
+            <option value="sports">Deportes</option>
+            <option value="entertainment">Entretenimiento</option>
+          </select>
+        </label>
+
+        <label class="grow">
+          Buscar (opcional)
+          <input id="query" type="search" maxlength="100" placeholder="Ej. inteligencia artificial" />
+        </label>
+
+        <button type="submit">Buscar</button>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section id="results" class="results" aria-label="Resultados"></section>
+    </main>
+
+    <footer class="site-footer">
+      Datos proporcionados por <a href="https://newsapi.org" target="_blank" rel="noopener noreferrer">News API</a>.
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
