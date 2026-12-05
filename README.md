@@ -4,7 +4,7 @@ Página web de noticias que muestra titulares por país y categoría, y permite 
 
 ## Demo
 
-- Repositorio: _(pegar aquí el enlace de GitHub)_
+- Repositorio: https://github.com/Gabriel-Sanchez-CB/proyecto-noticias-newsapi
 - Aplicación desplegada en Vercel: _(pegar aquí el enlace de Vercel)_
 
 ## Tecnologías
